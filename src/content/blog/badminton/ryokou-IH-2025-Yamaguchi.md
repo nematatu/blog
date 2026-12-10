@@ -5,7 +5,7 @@ date: "2026-03-19T09:00:00+09:00"
 draft: false
 tags: ["バドミントン", "写真"]
 ogImage: /ogp/interhigh-2025.png
-pinned: true
+updatedAt: "2026-12-10T12:09:57+09:00"
 ---
 
 ## 何枚か
