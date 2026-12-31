@@ -1,7 +1,7 @@
 ---
 title: "2026年 全日本総合参加レポート"
 date: "2026-12-31"
-draft: true
+draft: false
 tags: ["バドミントン"]
 ---
 
